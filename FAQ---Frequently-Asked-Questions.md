@@ -1,4 +1,4 @@
-# How can I use Google reCAPTCHA 2.0 ?
+# How can I use Google reCAPTCHA 2.0 instead of KCAPTCHA ?
 * Enable Extensions -> Plugins -> Captcha - ReCaptcha 2.0 with your keys.
 * Select Captcha - ReCaptcha from Global Configuration -> Site Settings -> Default Captcha
 * Select Components -> JComments -> Settings -> CAPTCHA -> RECAPTCHA
