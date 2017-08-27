@@ -22,3 +22,5 @@ Go to the section "Components --> Jcomments --> Settings --> Layout". In the opt
 
 # How can I insert an image / picture into my comment ?
 You must upload your image / picture to your cloud drive and insert the URL.
+
+[JComments official FAQ](http://www.joomlatune.com/jcomments-faq.html)
