@@ -13,8 +13,6 @@ Click to the save button after back to front-end of your site and reload to view
 Go to the section "Components --> Jcomments --> Settings --> Layout". In the option "Comment list --> Layout", you must choose "Tree".
 
 # How to display avatar ?
-* You must download and install the plugin Avatar from Jcomments website.
-* Then, go to the Plugin manager in your website and enable the plugin.
 * If you edit the plugin, you can choose the source of your avatar icon. On my Readme screenshot, I selected the Avatar Source and Default Avatar to use Gravatar.
 * Go to the Administration panel of Jcomments
 * In the section "General", enable the option "Miscellaneous --> enable plugins"
