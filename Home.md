@@ -1,8 +1,5 @@
 Welcome to the com_jcomments wiki!
 
-To view avatars with JComments, you must install the JComments Avatars plug-in:
-http://www.joomlatune.com/jcomments-plugins.html
-
 **How to turn on the avatars displaying?**
 Carry out the following actions in administrative panel of settings of JComments:
 
